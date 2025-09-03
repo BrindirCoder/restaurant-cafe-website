@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Delicious Bites</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="index.html">Delicious Bites</a>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="offers.html">Special Offers</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Menu</h1>
+            <p>Discover our delicious selection of dishes</p>
+        </div>
+    </div>
+
+    <!-- Menu Filter -->
+    <section class="menu-filter section-padding">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="appetizers">Appetizers</button>
+                <button class="filter-btn" data-filter="mains">Main Courses</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="menu-items section-padding">
+        <div class="container">
+            <div class="menu-grid">
+                <!-- Appetizers -->
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="assets/Appetizers/Bruschetta.webp" alt="Bruschetta">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Bruschetta</h3>
+                        <p>Toasted bread topped with tomatoes, garlic, and fresh basil</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$8.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="assets/Appetizers/Calamari.webp" alt="Calamari">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Crispy Calamari</h3>
+                        <p>Fried squid rings served with marinara sauce and lemon</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$12.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="assets/Appetizers/Caesar Salad.webp" alt="Caesar Salad">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Caesar Salad</h3>
+                        <p>Romaine lettuce, parmesan cheese, croutons, and Caesar dressing</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$9.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Main Courses -->
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="assets/Main Courses/Grilled Salmon.webp" alt="Grilled Salmon">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Grilled Salmon</h3>
+                        <p>Fresh Atlantic salmon with herbs, lemon, and seasonal vegetables</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$18.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="assets/Main Courses/Ribeye Steak.avif" alt="Ribeye Steak">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Ribeye Steak</h3>
+                        <p>12oz ribeye steak with garlic mashed potatoes and grilled asparagus</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$24.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="assets/Main Courses/Truffle Pasta" alt="Truffle Pasta">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Truffle Pasta</h3>
+                        <p>Homemade pasta with black truffle sauce and parmesan</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$16.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="assets/Main Courses/Chicken Parmesan.webp" alt="Chicken Parmesan">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Chicken Parmesan</h3>
+                        <p>Breaded chicken breast topped with marinara sauce and mozzarella</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$17.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="assets/Main Courses/Vegetable Curry.avif" alt="Vegetable Curry">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Vegetable Curry</h3>
+                        <p>Seasonal vegetables in a fragrant coconut curry sauce with basmati rice</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$14.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="assets/Main Courses/Fish Tacos.webp" alt="Fish Tacos">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Fish Tacos</h3>
+                        <p>Grilled fish in soft tortillas with cabbage slaw and chipotle mayo</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$13.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="assets/desserts/Chocolate Lava Cake.webp" alt="Chocolate Lava Cake">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Chocolate Lava Cake</h3>
+                        <p>Warm chocolate cake with a molten center, served with vanilla ice cream</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$8.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="assets/desserts/Tiramisu.webp" alt="Tiramisu">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Tiramisu</h3>
+                        <p>Classic Italian dessert with coffee-soaked ladyfingers and mascarpone</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$7.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="assets/desserts/Cheesecake.webp" alt="Cheesecake">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>New York Cheesecake</h3>
+                        <p>Creamy cheesecake with a graham cracker crust and berry compote</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$7.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Drinks -->
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">
+                        <img src="assets/drinks/Fresh Juice.webp" alt="Fresh Juice">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Fresh Orange Juice</h3>
+                        <p>Freshly squeezed orange juice</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$4.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">
+                        <img src="assets/drinks/Coffee.avif" alt="Coffee">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Specialty Coffee</h3>
+                        <p>Handcrafted coffee with your choice of milk and sweetener</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$3.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">
+                        <img src="assets/drinks/Cocktail.webp" alt="Cocktail">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Signature Cocktail</h3>
+                        <p>Our house special cocktail with premium spirits and fresh ingredients</p>
+                        <div class="menu-item-footer">
+                            <span class="price">$10.99</span>
+                            <button class="btn btn-small add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Delicious Bites</h2>
+                    <p>Serving exceptional food since 2010</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Food Street, Culinary City</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@deliciousbites.com</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Delicious Bites. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/menu.js"></script>
+</body>
+</html>

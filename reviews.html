@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Reviews - Delicious Bites</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/reviews.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="index.html">Delicious Bites</a>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="offers.html">Special Offers</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reviews.html" class="active">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Customer Reviews</h1>
+            <p>What our customers say about us</p>
+        </div>
+    </div>
+
+    <!-- Reviews Overview -->
+    <section class="reviews-overview section-padding">
+        <div class="container">
+            <div class="overview-content">
+                <div class="overview-stats">
+                    <div class="stat-card">
+                        <div class="stat-value">4.8</div>
+                        <div class="stat-label">Average Rating</div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-value">1,250+</div>
+                        <div class="stat-label">Total Reviews</div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-value">98%</div>
+                        <div class="stat-label">Would Recommend</div>
+                    </div>
+                </div>
+                
+                <div class="rating-distribution">
+                    <h3>Rating Distribution</h3>
+                    <div class="rating-bar">
+                        <span class="rating-label">5 stars</span>
+                        <div class="bar-container">
+                            <div class="bar" style="width: 75%"></div>
+                        </div>
+                        <span class="rating-count">938</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span class="rating-label">4 stars</span>
+                        <div class="bar-container">
+                            <div class="bar" style="width: 15%"></div>
+                        </div>
+                        <span class="rating-count">188</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span class="rating-label">3 stars</span>
+                        <div class="bar-container">
+                            <div class="bar" style="width: 7%"></div>
+                        </div>
+                        <span class="rating-count">88</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span class="rating-label">2 stars</span>
+                        <div class="bar-container">
+                            <div class="bar" style="width: 2%"></div>
+                        </div>
+                        <span class="rating-count">25</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span class="rating-label">1 star</span>
+                        <div class="bar-container">
+                            <div class="bar" style="width: 1%"></div>
+                        </div>
+                        <span class="rating-count">11</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="customer-reviews section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Recent Reviews</h2>
+                <p>Read what our customers have to say</p>
+            </div>
+            
+            <div class="reviews-filter">
+                <button class="filter-btn active" data-filter="all">All Reviews</button>
+                <button class="filter-btn" data-filter="5">5 Stars</button>
+                <button class="filter-btn" data-filter="4">4 Stars</button>
+                <button class="filter-btn" data-filter="3">3 Stars</button>
+                <button class="filter-btn" data-filter="with-images">With Images</button>
+            </div>
+            
+            <div class="reviews-container">
+                <div class="review-card" data-rating="5">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="assets/customer/Sarah Johnson.jpg" alt="Sarah Johnson" class="reviewer-avatar">
+                            <div>
+                                <h4>Sarah Johnson</h4>
+                                <div class="review-date">October 15, 2023</div>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>The food was absolutely amazing! Every dish was beautifully presented and tasted even better than it looked. The service was exceptional too. Our server was attentive and knowledgeable about the menu. I especially loved the grilled salmon - it was cooked to perfection. Will definitely be coming back!</p>
+                    </div>
+                    <div class="review-images">
+                        <img src="assets/Main Courses/Fish Tacos.webp" alt="Food" class="review-image">
+                        <img src="assets/Main Courses/Ribeye Steak.avif" alt="Food" class="review-image">
+                        <img src="assets/Main Courses/Chicken Parmesan.webp" alt="Food" class="review-image">
+                    </div>
+                    <div class="review-actions">
+                        <button class="helpful-btn"><i class="far fa-thumbs-up"></i> Helpful (24)</button>
+                        <button class="reply-btn"><i class="far fa-comment"></i> Reply</button>
+                    </div>
+                </div>
+                
+                <div class="review-card" data-rating="5">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="assets/customer/Michael Chen.jpg" alt="Michael Chen" class="reviewer-avatar">
+                            <div>
+                                <h4>Michael Chen</h4>
+                                <div class="review-date">October 10, 2023</div>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>I've been to many restaurants, but Delicious Bites is truly special. The atmosphere is cozy, the staff is friendly, and the food is out of this world! The truffle pasta was a standout dish - rich, flavorful, and perfectly cooked. The dessert menu is also impressive. Highly recommend the chocolate lava cake!</p>
+                    </div>
+                    <div class="review-actions">
+                        <button class="helpful-btn"><i class="far fa-thumbs-up"></i> Helpful (18)</button>
+                        <button class="reply-btn"><i class="far fa-comment"></i> Reply</button>
+                    </div>
+                </div>
+                
+                <div class="review-card" data-rating="4">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="assets/customer/Emma Williams.avif" alt="Emma Williams" class="reviewer-avatar">
+                            <div>
+                                <h4>Emma Williams</h4>
+                                <div class="review-date">October 5, 2023</div>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>The perfect place for a special occasion. The attention to detail in both food and service is impressive. We celebrated our anniversary here and it was memorable. The only reason I'm not giving 5 stars is that the restaurant was a bit noisy when we visited. Otherwise, everything was excellent. Highly recommend the tasting menu!</p>
+                    </div>
+                    <div class="review-images">
+                        <img src="assets/desserts/Tiramisu.webp" alt="Food" class="review-image">
+                        <img src="assets/Special Offers image/Lunch Special.jpg" alt="Food" class="review-image">
+                    </div>
+                    <div class="review-actions">
+                        <button class="helpful-btn"><i class="far fa-thumbs-up"></i> Helpful (15)</button>
+                        <button class="reply-btn"><i class="far fa-comment"></i> Reply</button>
+                    </div>
+                </div>
+                
+                <div class="review-card" data-rating="5">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="assets/customer/David Brown.jpg" alt="David Brown" class="reviewer-avatar">
+                            <div>
+                                <h4>David Brown</h4>
+                                <div class="review-date">September 28, 2023</div>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>Exceptional dining experience from start to finish. The staff went above and beyond to make our family dinner special. The food was fresh, flavorful, and beautifully presented. The kids loved the menu options, and the adults appreciated the sophisticated flavors. The manager even came by to check on us, which was a nice touch.</p>
+                    </div>
+                    <div class="review-actions">
+                        <button class="helpful-btn"><i class="far fa-thumbs-up"></i> Helpful (12)</button>
+                        <button class="reply-btn"><i class="far fa-comment"></i> Reply</button>
+                    </div>
+                </div>
+                
+                <div class="review-card" data-rating="3">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <img src="assets/customer/Lisa Anderson.jpg" alt="Lisa Anderson" class="reviewer-avatar">
+                            <div>
+                                <h4>Lisa Anderson</h4>
+                                <div class="review-date">September 20, 2023</div>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>The food was good, but not exceptional as I expected based on the reviews. The service was a bit slow during peak hours, and we had to wait longer than usual for our main courses. The ambiance is nice, but the tables are quite close together. It's an okay place, but I'm not sure if I would rush back.</p>
+                    </div>
+                    <div class="review-actions">
+                        <button class="helpful-btn"><i class="far fa-thumbs-up"></i> Helpful (8)</button>
+                        <button class="reply-btn"><i class="far fa-comment"></i> Reply</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="load-more">
+                <button class="btn btn-primary">Load More Reviews</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Write a Review -->
+    <section class="write-review section-padding">
+        <div class="container">
+            <div class="review-form-container">
+                <h2>Write a Review</h2>
+                <p>Share your experience with us</p>
+                
+                <form id="reviewForm">
+                    <div class="form-group">
+                        <label for="reviewer-name">Your Name</label>
+                        <input type="text" id="reviewer-name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reviewer-email">Your Email</label>
+                        <input type="email" id="reviewer-email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Rating</label>
+                        <div class="star-rating">
+                            <i class="far fa-star" data-rating="1"></i>
+                            <i class="far fa-star" data-rating="2"></i>
+                            <i class="far fa-star" data-rating="3"></i>
+                            <i class="far fa-star" data-rating="4"></i>
+                            <i class="far fa-star" data-rating="5"></i>
+                        </div>
+                        <input type="hidden" id="rating" value="0">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="review-title">Review Title</label>
+                        <input type="text" id="review-title" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="review-content">Your Review</label>
+                        <textarea id="review-content" rows="5" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Upload Images (Optional)</label>
+                        <div class="image-upload">
+                            <label for="review-images" class="upload-label">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <span>Click to upload images</span>
+                            </label>
+                            <input type="file" id="review-images" multiple accept="image/*">
+                            <div class="image-preview"></div>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Submit Review</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Delicious Bites</h2>
+                    <p>Serving exceptional food since 2010</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Food Street, Culinary City</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@deliciousbites.com</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Delicious Bites. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/reviews.js"></script>
+</body>
+</html>

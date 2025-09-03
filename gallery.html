@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Delicious Bites</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="index.html">Delicious Bites</a>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="offers.html">Special Offers</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Gallery</h1>
+            <p>Explore our restaurant and delicious dishes</p>
+        </div>
+    </div>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter section-padding">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="food">Food</button>
+                <button class="filter-btn" data-filter="interior">Interior</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+                <button class="filter-btn" data-filter="team">Team</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-grid section-padding">
+        <div class="container">
+            <div class="gallery-items">
+                <!-- Food Items -->
+                <div class="gallery-item" data-category="food">
+                    <img src="assets/Appetizers/Signature Appetizer.jpg " alt="Appetizer">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Signature Appetizer</h3>
+                            <p>Our most popular starter</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="food">
+                    <img src="assets/Main Courses/Grilled Salmon.webp" alt="Main Course">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Grilled Salmon</h3>
+                            <p>Fresh Atlantic salmon</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="food">
+                    <img src="assets/desserts/Chocolate Lava Cake.webp" alt="Dessert">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Chocolate Lava Cake</h3>
+                            <p>Decadent chocolate dessert</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="food">
+                    <img src="assets/Main Courses/Truffle Pasta" alt="Pasta">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Truffle Pasta</h3>
+                            <p>Homemade pasta with truffle sauce</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="food">
+                    <img src="assets/Appetizers/Caesar Salad.webp" alt="Salad">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Caesar Salad</h3>
+                            <p>Fresh romaine with Caesar dressing</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="food">
+                    <img src="assets/Main Courses/Ribeye Steak.avif" alt="Steak">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Ribeye Steak</h3>
+                            <p>Premium cut with seasonal vegetables</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Interior Items -->
+                <div class="gallery-item" data-category="interior">
+                    <img src="assets/gallery/Dining Area.jpg" alt="Dining Area">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Main Dining Area</h3>
+                            <p>Comfortable and elegant atmosphere</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="interior">
+                    <img src="assets/gallery/Bar.jpg" alt="Bar">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Bar Area</h3>
+                            <p>Extensive selection of beverages</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="interior">
+                    <img src="assets/gallery/Private Dining Room.jpg" alt="Private Dining">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Private Dining Room</h3>
+                            <p>Perfect for special occasions</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="interior">
+                    <img src="assets/gallery/Outdoor Patio.jpg" alt="Outdoor Seating">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Outdoor Patio</h3>
+                            <p>Al fresco dining in good weather</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Events Items -->
+                <div class="gallery-item" data-category="events">
+                    <img src="assets/gallery/Birthday Party.jpg" alt="Birthday Party">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Birthday Celebration</h3>
+                            <p>Making memories with us</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="events">
+                    <img src="assets/gallery/Corporate Dinner.jpg" alt="Corporate Event">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Corporate Dinner</h3>
+                            <p>Professional events with style</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="events">
+                    <img src="assets/gallery/Wedding Reception.jpg" alt="Wedding Reception">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Wedding Reception</h3>
+                            <p>Your special day, perfectly catered</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Team Items -->
+                <div class="gallery-item" data-category="team">
+                    <img src="assets/gallery/chef team.jpg" alt="Chef Team">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Chef Team</h3>
+                            <p>Our talented culinary experts</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="team">
+                    <img src="assets/gallery/Service Team.jpg" alt="Service Staff">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Service Team</h3>
+                            <p>Dedicated to your experience</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="team">
+                    <img src="assets/gallery/Management Team.jpg" alt="Management">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Management Team</h3>
+                            <p>Leading with passion</p>
+                        </div>
+                        <a href="#" class="gallery-expand"><i class="fas fa-expand"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal">
+        <div class="lightbox-content">
+            <span class="close-lightbox">&times;</span>
+            <img src="" alt="" class="lightbox-image">
+            <div class="lightbox-caption">
+                <h3></h3>
+                <p></p>
+            </div>
+            <div class="lightbox-controls">
+                <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Delicious Bites</h2>
+                    <p>Serving exceptional food since 2010</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Food Street, Culinary City</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@deliciousbites.com</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Delicious Bites. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/gallery.js"></script>
+</body>
+</html>
